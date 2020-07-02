@@ -59,7 +59,6 @@ test2<- hotdeck(test)
 
 str(shakiru2)
 
-shaju
 
 #################################################################
 #DATA PRE-PROCESSING AND CREATION OF TRAINING AND TEST DATASETS					    #
